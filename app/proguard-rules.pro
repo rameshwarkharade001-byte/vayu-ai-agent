@@ -1,0 +1,1 @@
+# Vayu AI ProGuard rules

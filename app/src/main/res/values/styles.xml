@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vayu_icon_bg">#04060C</color>
+    <style name="Theme.VayuAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">#04060C</item>
+        <item name="android:statusBarColor">#04060C</item>
+        <item name="android:navigationBarColor">#04060C</item>
+    </style>
+</resources>
